@@ -1,29 +1,29 @@
 {
   "android": {
-    "version": "1.18.1",
-    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/android/sahra-player-1.18.1.apk",
-    "notes": "New app icon and Android TV banner.",
+    "version": "1.18.2",
+    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/android/sahra-player-1.18.2.apk",
+    "notes": "You can now switch to another account from the start screen.",
     "force": false,
-    "code": 34,
+    "code": 35,
     "minCode": 0,
-    "sha256": "6ffb88ae72e6bef45ddd0866d56a949f5cc8282ceead8dcb438b98f279b7f8a4"
+    "sha256": "3bee6be3e045a0192f1cc936b16f415c661b30f3efb45afa53f3df4f1cfc42d8"
   },
   "windows": {
-    "version": "1.18.1",
-    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/windows/sahra-player-1.18.1.exe",
-    "notes": "New app icon.",
+    "version": "1.18.2",
+    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/windows/sahra-player-1.18.2.exe",
+    "notes": "You can now switch to another account from the start screen.",
     "force": false,
-    "build": 43,
+    "build": 44,
     "minBuild": 0,
     "signature": "49e3f28e73fd7b1794acd1fd8727bc9622128cab49692a3c78453af3e6d01533496e4b5a8d6e2d33e430e99641b25920e8e8f2eb802694b331e19b5ef3d39900",
     "onefile": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/windows/sahra-onefile-1.18.1.exe",
-      "signature": "bfef2692ef8faf7e62cd8de1521f9a0eaebc8d915cb0603756cf7a3d869587239cf5d585ca9d5bdc24db61a553747235eedf73d460362700132f891b64463209"
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/windows/sahra-onefile-1.18.2.exe",
+      "signature": "ea00a838063ad31244e3d8150e1298391ed24e29831c42938f0fc0f556cd1e8f99941c644a07f0334ac2b62dafad3e174eb83f1c4059c0013b90eb0174eb6900"
     },
     "installer": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/installers/Sahra-Player-Setup-1.18.1.exe",
-      "size": 83301459,
-      "signature": "783070645dcdb93df6e48235d7f87753a24719bcc84cb67561979837427770af068b8b1aaac30596e07b2271a2ff3c48b5697b5534ba86aab4eb7aaee2ec1f08"
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/installers/Sahra-Player-Setup-1.18.2.exe",
+      "size": 83301300,
+      "signature": "69eb26253b917ac5c49fbb66b76915f3d21091be47302dada1803466556f10b23b4cf1b98a921139deda3847867a4d6d6c2bddb4f148352b8fa4e5dab6ff6a0d"
     }
   }
 }
