@@ -1,12 +1,12 @@
 {
   "android": {
-    "version": "1.18.2",
-    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/android/sahra-player-1.18.2.apk",
-    "notes": "You can now switch to another account from the start screen.",
+    "version": "1.18.3",
+    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/android/sahra-player-1.18.3.apk",
+    "notes": "Count badges easier to read; Sort, IMDb, Period and Genre open a list to pick from; poster rows scroll whole on TV.",
     "force": false,
-    "code": 35,
+    "code": 36,
     "minCode": 0,
-    "sha256": "3bee6be3e045a0192f1cc936b16f415c661b30f3efb45afa53f3df4f1cfc42d8"
+    "sha256": "a721c2cc4a739e8ac46d40411a756be9d6ae5029a03ca947372841982f87887e"
   },
   "windows": {
     "version": "1.18.2",
