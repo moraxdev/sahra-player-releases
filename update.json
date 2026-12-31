@@ -1,29 +1,29 @@
 {
   "android": {
-    "version": "1.19.1",
-    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/android/sahra-player-1.19.1.apk",
-    "notes": "Fixes found by the new quality checks: categories and seasons from more providers, very large catalogues, and on TV the featured title now leaves the first row of posters fully visible.",
+    "version": "1.19.2",
+    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/android/sahra-player-1.19.2.apk",
+    "notes": "Favourites and resume positions are now kept separately for channels, movies and episodes; signing out clears the old account's favourites; clearer messages when the server can't be reached; TV guide import fixes.",
     "force": false,
-    "code": 38,
+    "code": 39,
     "minCode": 0,
-    "sha256": "7dd91877c2db768f4f84bb31f1a3da6e253d9191b559cc567c757b7cfa5d8b0f"
+    "sha256": "6191eb7d26387689fde6ea155d2ab46822f11b42950ba8ff0c9c11dad339b41a"
   },
   "windows": {
-    "version": "1.19.1",
-    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/windows/sahra-player-1.19.1.exe",
-    "notes": "Fixes found by the new quality checks: categories and seasons from more providers, very large catalogues, and on TV the featured title now leaves the first row of posters fully visible.",
+    "version": "1.19.2",
+    "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/windows/sahra-player-1.19.2.exe",
+    "notes": "Favourites and resume positions are now kept separately for channels, movies and episodes; signing out clears the old account's favourites; clearer messages when the server can't be reached; TV guide import fixes.",
     "force": false,
-    "build": 46,
+    "build": 47,
     "minBuild": 0,
     "signature": "49e3f28e73fd7b1794acd1fd8727bc9622128cab49692a3c78453af3e6d01533496e4b5a8d6e2d33e430e99641b25920e8e8f2eb802694b331e19b5ef3d39900",
     "onefile": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/windows/sahra-onefile-1.19.1.exe",
-      "signature": "5f254da6b715a8c3ee5ff4300da428d349fd0ac64e1c3399c5697cd1948b90ccb7181152561d40929611f1b8c380b6095b35c7449ab4f195b1e62f9fc2e66b02"
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/windows/sahra-onefile-1.19.2.exe",
+      "signature": "5e16015bee2373028f69305b8828eea806d7c07e8e6403eea7910f774543979f4c110cde064a0664f3d405a161cbd21e92b86cb069d3593b7e55e2d1df654a02"
     },
     "installer": {
-      "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/installers/Sahra-Player-Setup-1.19.1.exe",
-      "size": 83303014,
-      "signature": "5de2938c8000f831b590dbd395ac04ca0013178dd311b64e402ae6948f53cd5d228558d7a1aa31de228f0f0fee2fc66f7d03774c03b2c924e7fb3c429a48d203"
+      "url": "https://raw.githubusercontent.com/moraxdev/sahra-player-releases/main/installers/Sahra-Player-Setup-1.19.2.exe",
+      "size": 83306733,
+      "signature": "0db2b6c24f94eb9cc1d62cc53b15df11288568d654d7d745d0ccbe53adc9faaf35b2109dd28895f556be930de05f7d21a1efe06cd51328dd572d0d4cd4016003"
     }
   }
 }
